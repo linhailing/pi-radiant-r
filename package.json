@@ -1,0 +1,43 @@
+{
+  "name": "pi-radiant-r",
+  "version": "1.0.0",
+  "description": "A polished cyan-blue dark theme and optional R header for Pi",
+  "keywords": [
+    "pi-package",
+    "pi-theme",
+    "theme",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "linhailing",
+    "email": "hailing.lin@outlook.com",
+    "url": "https://github.com/linhailing"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/linhailing/pi-radiant-r.git"
+  },
+  "homepage": "https://github.com/linhailing/pi-radiant-r#readme",
+  "bugs": {
+    "url": "https://github.com/linhailing/pi-radiant-r/issues"
+  },
+  "files": [
+    "extensions",
+    "themes",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "themes": [
+      "./themes/radiant-r.json"
+    ],
+    "extensions": [
+      "./extensions/radiant-r-header.ts"
+    ]
+  }
+}
