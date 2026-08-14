@@ -123,14 +123,12 @@ function applyHeader(pi: ExtensionAPI, ctx: ExtensionContext): void {
 		invalidate() {},
 		render(width: number): string[] {
 			const config = loadConfig(ctx);
-			if (width < 4) return [truncateToWidth(config.text, width, "")];
+			const titleLines = renderRLogo(theme);
+			if (width < 4) {
+				return [truncateToWidth(titleLines[0] ?? "", width, "")];
+			}
 
 			const paint = (text: string) => theme.fg(config.color, text);
-			const title = theme.bold(config.text || " ");
-			const titleLines =
-				config.text.trim().toUpperCase() === "R"
-					? renderRLogo(theme)
-					: [paint(title)];
 			const version = config.showVersion ? `Pi v${VERSION}` : "";
 			const modelText =
 				config.showModel && ctx.model
